@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>批处理结果浏览器 - 三层级联动</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        /* 头部样式 */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 14px;
+        }
+
+        /* 文件上传区 */
+        .file-upload-section {
+            padding: 30px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .upload-area {
+            border: 2px dashed #667eea;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            background: #f8f9ff;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .upload-area:hover {
+            background: #f0f2ff;
+            border-color: #5568d3;
+        }
+
+        .upload-area.dragover {
+            background: #e8ebff;
+            border-color: #4451b8;
+        }
+
+        .upload-icon {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .upload-text {
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .upload-hint {
+            color: #999;
+            font-size: 12px;
+        }
+
+        #file-input {
+            display: none;
+        }
+
+        /* 状态信息 */
+        .status-bar {
+            padding: 20px 30px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #e0e0e0;
+            display: none;
+        }
+
+        .status-bar.show {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .status-info {
+            display: flex;
+            gap: 30px;
+        }
+
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .status-label {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .status-value {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .reload-btn {
+            padding: 8px 20px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .reload-btn:hover {
+            background: #5568d3;
+        }
+
+        /* 三层级联动主容器 */
+        .cascade-container {
+            display: grid;
+            grid-template-columns: 350px 450px 1fr;
+            gap: 0;
+            height: calc(100vh - 350px);
+            min-height: 600px;
+        }
+
+        /* 通用列样式 */
+        .column {
+            border-right: 1px solid #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .column:last-child {
+            border-right: none;
+        }
+
+        .column-header {
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .column-header .count {
+            background: rgba(255,255,255,0.2);
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+
+        .column-content {
+            flex: 1;
+            overflow-y: auto;
+            padding: 15px;
+        }
+
+        /* 滚动条样式 */
+        .column-content::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .column-content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        .column-content::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 4px;
+        }
+
+        .column-content::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        /* 第一列：评论列表 */
+        .comment-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .comment-item:hover {
+            border-color: #667eea;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+        }
+
+        .comment-item.active {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .comment-id {
+            font-size: 12px;
+            color: #999;
+        }
+
+        .comment-badges {
+            display: flex;
+            gap: 6px;
+        }
+
+        .badge {
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .badge-channel {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .badge-type {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+
+        .comment-preview {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .comment-meta {
+            margin-top: 10px;
+            font-size: 12px;
+            color: #666;
+            display: flex;
+            gap: 15px;
+        }
+
+        /* 第二列：段落列表 */
+        .segment-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .segment-item:hover {
+            border-color: #667eea;
+            box-shadow: 0 2px 8px rgba(102, 126, 234, 0.15);
+        }
+
+        .segment-item.active {
+            border-color: #667eea;
+            background: #f8f9ff;
+        }
+
+        .segment-index {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 8px;
+        }
+
+        .segment-text {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .segment-keyword-count {
+            font-size: 12px;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        /* 第三列：关键词列表 */
+        .keywords-container {
+            display: grid;
+            gap: 15px;
+        }
+
+        .keyword-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            transition: all 0.3s;
+        }
+
+        .keyword-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+        }
+
+        .keyword-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .keyword-index {
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .keyword-sentiment {
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .sentiment-positive {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .sentiment-negative {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .sentiment-neutral {
+            background: #f5f5f5;
+            color: #616161;
+        }
+
+        .keyword-fields {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .keyword-field {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .field-label {
+            font-size: 12px;
+            color: #999;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .field-value {
+            font-size: 14px;
+            color: #333;
+            padding: 8px 12px;
+            background: #f5f5f5;
+            border-radius: 6px;
+            line-height: 1.4;
+        }
+
+        /* 空状态 */
+        .empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            color: #999;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .empty-state-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        .empty-state-text {
+            font-size: 16px;
+        }
+
+        /* 筛选控制区 */
+        .filter-section {
+            padding: 20px 30px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #e0e0e0;
+            display: none;
+        }
+
+        .filter-section.show {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .filter-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .filter-label {
+            font-size: 14px;
+            color: #666;
+            font-weight: 600;
+        }
+
+        .filter-select {
+            padding: 8px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            background: white;
+            cursor: pointer;
+        }
+
+        /* 加载动画 */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .loading.show {
+            display: block;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* 搜索框 */
+        .search-box {
+            padding: 15px;
+            background: #f5f5f5;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <div class="header">
+            <h1>批处理结果浏览器</h1>
+            <p>三层级联动：评论 → 段落 → 关键词</p>
+        </div>
+
+        <!-- 文件上传区 -->
+        <div class="file-upload-section">
+            <div class="upload-area" id="upload-area">
+                <div class="upload-icon">📁</div>
+                <div class="upload-text">点击或拖拽上传批处理结果JSON文件</div>
+                <div class="upload-hint">支持 final_results.json 或其他批处理结果文件</div>
+                <input type="file" id="file-input" accept=".json">
+            </div>
+        </div>
+
+        <!-- 状态信息栏 -->
+        <div class="status-bar" id="status-bar">
+            <div class="status-info">
+                <div class="status-item">
+                    <span class="status-label">文件名:</span>
+                    <span class="status-value" id="file-name">-</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">批处理ID:</span>
+                    <span class="status-value" id="batch-id">-</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">评论总数:</span>
+                    <span class="status-value" id="total-comments">-</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">成功:</span>
+                    <span class="status-value" style="color: #4caf50;" id="success-count">-</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">失败:</span>
+                    <span class="status-value" style="color: #f44336;" id="failure-count">-</span>
+                </div>
+            </div>
+            <button class="reload-btn" onclick="location.reload()">重新加载</button>
+        </div>
+
+        <!-- 筛选区 -->
+        <div class="filter-section" id="filter-section">
+            <div class="filter-group">
+                <span class="filter-label">渠道:</span>
+                <select class="filter-select" id="channel-filter" onchange="applyFilters()">
+                    <option value="all">全部</option>
+                    <option value="autohome">汽车之家</option>
+                    <option value="dongchedi">懂车帝</option>
+                    <option value="yiche">易车</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">类型:</span>
+                <select class="filter-select" id="type-filter" onchange="applyFilters()">
+                    <option value="all">全部</option>
+                    <option value="owner">车主口碑</option>
+                    <option value="visitor">游客评论</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <span class="filter-label">状态:</span>
+                <select class="filter-select" id="status-filter" onchange="applyFilters()">
+                    <option value="all">全部</option>
+                    <option value="success">成功</option>
+                    <option value="failure">失败</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- 加载动画 -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <div>正在加载数据...</div>
+        </div>
+
+        <!-- 三层级联动主容器 -->
+        <div class="cascade-container" id="cascade-container" style="display: none;">
+            <!-- 第一列：评论列表 -->
+            <div class="column">
+                <div class="column-header">
+                    <span>📝 评论列表</span>
+                    <span class="count" id="comments-count">0</span>
+                </div>
+                <div class="search-box">
+                    <input type="text" class="search-input" id="comment-search" placeholder="搜索评论ID或内容..." oninput="searchComments()">
+                </div>
+                <div class="column-content" id="comments-list">
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📄</div>
+                        <div class="empty-state-text">请选择一条评论</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第二列：段落列表 -->
+            <div class="column">
+                <div class="column-header">
+                    <span>📄 段落列表</span>
+                    <span class="count" id="segments-count">0</span>
+                </div>
+                <div class="column-content" id="segments-list">
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📋</div>
+                        <div class="empty-state-text">请先选择评论</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 第三列：关键词列表 -->
+            <div class="column">
+                <div class="column-header">
+                    <span>🔑 关键词列表</span>
+                    <span class="count" id="keywords-count">0</span>
+                </div>
+                <div class="column-content" id="keywords-list">
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🏷️</div>
+                        <div class="empty-state-text">请先选择段落</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 全局数据存储
+        let batchData = null;
+        let filteredResults = [];
+        let selectedComment = null;
+        let selectedSegment = null;
+
+        // DOM元素
+        const uploadArea = document.getElementById('upload-area');
+        const fileInput = document.getElementById('file-input');
+        const statusBar = document.getElementById('status-bar');
+        const filterSection = document.getElementById('filter-section');
+        const loading = document.getElementById('loading');
+        const cascadeContainer = document.getElementById('cascade-container');
+
+        // 文件上传事件
+        uploadArea.addEventListener('click', () => fileInput.click());
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.classList.remove('dragover');
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            const file = e.dataTransfer.files[0];
+            if (file && file.name.endsWith('.json')) {
+                loadFile(file);
+            } else {
+                alert('请上传JSON文件');
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                loadFile(file);
+            }
+        });
+
+        // 加载文件
+        function loadFile(file) {
+            loading.classList.add('show');
+            cascadeContainer.style.display = 'none';
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    batchData = JSON.parse(e.target.result);
+                    initializeData();
+                    loading.classList.remove('show');
+                    cascadeContainer.style.display = 'grid';
+                    statusBar.classList.add('show');
+                    filterSection.classList.add('show');
+                } catch (error) {
+                    alert('JSON文件解析失败：' + error.message);
+                    loading.classList.remove('show');
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        // 初始化数据
+        function initializeData() {
+            // 更新状态栏
+            document.getElementById('file-name').textContent = batchData.batch_id || '未知';
+            document.getElementById('batch-id').textContent = batchData.batch_id || '-';
+
+            const results = batchData.results || [];
+            const successCount = results.filter(r => r.success).length;
+            const failureCount = results.filter(r => !r.success).length;
+
+            document.getElementById('total-comments').textContent = results.length;
+            document.getElementById('success-count').textContent = successCount;
+            document.getElementById('failure-count').textContent = failureCount;
+
+            // 初始化筛选数据
+            filteredResults = results;
+            renderCommentsList();
+        }
+
+        // 应用筛选
+        function applyFilters() {
+            const channelFilter = document.getElementById('channel-filter').value;
+            const typeFilter = document.getElementById('type-filter').value;
+            const statusFilter = document.getElementById('status-filter').value;
+
+            filteredResults = (batchData.results || []).filter(result => {
+                if (channelFilter !== 'all' && result.channel !== channelFilter) return false;
+                if (typeFilter !== 'all' && result.user_type !== typeFilter) return false;
+                if (statusFilter === 'success' && !result.success) return false;
+                if (statusFilter === 'failure' && result.success) return false;
+                return true;
+            });
+
+            selectedComment = null;
+            selectedSegment = null;
+            renderCommentsList();
+            renderSegmentsList();
+            renderKeywordsList();
+        }
+
+        // 搜索评论
+        function searchComments() {
+            const searchTerm = document.getElementById('comment-search').value.toLowerCase();
+            const channelFilter = document.getElementById('channel-filter').value;
+            const typeFilter = document.getElementById('type-filter').value;
+            const statusFilter = document.getElementById('status-filter').value;
+
+            filteredResults = (batchData.results || []).filter(result => {
+                if (channelFilter !== 'all' && result.channel !== channelFilter) return false;
+                if (typeFilter !== 'all' && result.user_type !== typeFilter) return false;
+                if (statusFilter === 'success' && !result.success) return false;
+                if (statusFilter === 'failure' && result.success) return false;
+
+                if (searchTerm) {
+                    const contentId = result.content_id || '';
+                    const segments = result.segments || [];
+                    const fullText = segments.map(s => s.text || '').join(' ').toLowerCase();
+
+                    if (!contentId.includes(searchTerm) && !fullText.includes(searchTerm)) {
+                        return false;
+                    }
+                }
+
+                return true;
+            });
+
+            selectedComment = null;
+            selectedSegment = null;
+            renderCommentsList();
+            renderSegmentsList();
+            renderKeywordsList();
+        }
+
+        // 渲染评论列表
+        function renderCommentsList() {
+            const container = document.getElementById('comments-list');
+            document.getElementById('comments-count').textContent = filteredResults.length;
+
+            if (filteredResults.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📄</div>
+                        <div class="empty-state-text">暂无符合条件的评论</div>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = filteredResults.map((result, index) => {
+                const segments = result.segments || [];
+                const fullText = segments.map(s => s.text || '').join('');
+                const preview = fullText.substring(0, 150) + (fullText.length > 150 ? '...' : '');
+
+                const channelMap = {
+                    'autohome': '汽车之家',
+                    'dongchedi': '懂车帝',
+                    'yiche': '易车'
+                };
+
+                const typeMap = {
+                    'owner': '车主',
+                    'visitor': '游客'
+                };
+
+                const isActive = selectedComment === result;
+                const statusIcon = result.success ? '✅' : '❌';
+
+                return `
+                    <div class="comment-item ${isActive ? 'active' : ''}" onclick="selectComment(${index})">
+                        <div class="comment-header">
+                            <span class="comment-id">${statusIcon} ID: ${result.content_id}</span>
+                            <div class="comment-badges">
+                                <span class="badge badge-channel">${channelMap[result.channel] || result.channel}</span>
+                                <span class="badge badge-type">${typeMap[result.user_type] || result.user_type}</span>
+                            </div>
+                        </div>
+                        <div class="comment-preview">${preview}</div>
+                        <div class="comment-meta">
+                            <span>段落数: ${segments.length}</span>
+                            <span>关键词数: ${countKeywords(segments)}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // 选择评论
+        function selectComment(index) {
+            selectedComment = filteredResults[index];
+            selectedSegment = null;
+            renderCommentsList();
+            renderSegmentsList();
+            renderKeywordsList();
+        }
+
+        // 渲染段落列表
+        function renderSegmentsList() {
+            const container = document.getElementById('segments-list');
+
+            if (!selectedComment) {
+                document.getElementById('segments-count').textContent = '0';
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📋</div>
+                        <div class="empty-state-text">请先选择评论</div>
+                    </div>
+                `;
+                return;
+            }
+
+            const segments = selectedComment.segments || [];
+            document.getElementById('segments-count').textContent = segments.length;
+
+            if (segments.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📋</div>
+                        <div class="empty-state-text">该评论暂无段落</div>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = segments.map((segment, index) => {
+                const keywords = segment.keywords || [];
+                const isActive = selectedSegment === segment;
+
+                return `
+                    <div class="segment-item ${isActive ? 'active' : ''}" onclick="selectSegment(${index})">
+                        <div class="segment-index">段落 ${index + 1} (${segment.start_index}-${segment.end_index})</div>
+                        <div class="segment-text">${segment.text}</div>
+                        <div class="segment-keyword-count">关键词数: ${keywords.length}</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // 选择段落
+        function selectSegment(index) {
+            const segments = selectedComment.segments || [];
+            selectedSegment = segments[index];
+            renderSegmentsList();
+            renderKeywordsList();
+        }
+
+        // 渲染关键词列表
+        function renderKeywordsList() {
+            const container = document.getElementById('keywords-list');
+
+            if (!selectedSegment) {
+                document.getElementById('keywords-count').textContent = '0';
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🏷️</div>
+                        <div class="empty-state-text">请先选择段落</div>
+                    </div>
+                `;
+                return;
+            }
+
+            const keywords = selectedSegment.keywords || [];
+            document.getElementById('keywords-count').textContent = keywords.length;
+
+            if (keywords.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🏷️</div>
+                        <div class="empty-state-text">该段落暂无关键词</div>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = `
+                <div class="keywords-container">
+                    ${keywords.map((keyword, index) => {
+                        const sentimentClass = {
+                            '正面': 'sentiment-positive',
+                            '负面': 'sentiment-negative',
+                            '中性': 'sentiment-neutral'
+                        }[keyword['正负面情绪']] || 'sentiment-neutral';
+
+                        return `
+                            <div class="keyword-card">
+                                <div class="keyword-header">
+                                    <span class="keyword-index">#${index + 1}</span>
+                                    <span class="keyword-sentiment ${sentimentClass}">${keyword['正负面情绪']}</span>
+                                </div>
+                                <div class="keyword-fields">
+                                    <div class="keyword-field">
+                                        <span class="field-label">对象</span>
+                                        <span class="field-value">${keyword['对象'] || '-'}</span>
+                                    </div>
+                                    <div class="keyword-field">
+                                        <span class="field-label">属性</span>
+                                        <span class="field-value">${keyword['属性'] || '-'}</span>
+                                    </div>
+                                    <div class="keyword-field">
+                                        <span class="field-label">评价</span>
+                                        <span class="field-value">${keyword['评价'] || '-'}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+            `;
+        }
+
+        // 统计关键词数量
+        function countKeywords(segments) {
+            return segments.reduce((total, segment) => {
+                return total + (segment.keywords ? segment.keywords.length : 0);
+            }, 0);
+        }
+    </script>
+</body>
+</html>

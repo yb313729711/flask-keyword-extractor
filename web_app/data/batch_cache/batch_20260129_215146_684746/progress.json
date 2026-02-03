@@ -1,0 +1,21 @@
+{
+  "batch_id": "batch_20260129_215146_684746",
+  "total_count": 3,
+  "processed_count": 3,
+  "success_count": 3,
+  "failed_count": 0,
+  "start_time": "2026-01-29T21:51:46.685776",
+  "last_update_time": "2026-01-29T21:52:06.062543",
+  "status": "completed",
+  "batches": [
+    {
+      "batch_num": 1,
+      "file": "batch_1_1-3.json",
+      "start_index": 0,
+      "end_index": 3,
+      "count": 3
+    }
+  ],
+  "failed_items": [],
+  "end_time": "2026-01-29T21:52:06.062543"
+}

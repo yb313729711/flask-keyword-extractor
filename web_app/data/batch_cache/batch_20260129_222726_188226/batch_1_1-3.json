@@ -1,0 +1,135 @@
+{
+  "batch_num": 1,
+  "start_index": 0,
+  "end_index": 3,
+  "count": 3,
+  "timestamp": "2026-01-29T22:27:50.947856",
+  "results": [
+    {
+      "content_id": "test_001",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "这是一条测试评论内容，用于验证批处理功能。",
+          "start_index": 0,
+          "end_index": 21,
+          "keywords": [
+            {
+              "对象": "测试内容",
+              "属性": "批处理功能",
+              "评价": "验证",
+              "正负面情绪": "中性"
+            }
+          ],
+          "extraction_success": true,
+          "extraction_error": null
+        },
+        {
+          "text": "车的空间很大，驾驶感受不错。",
+          "start_index": 21,
+          "end_index": 35,
+          "keywords": [
+            {
+              "对象": "空间",
+              "属性": "大小",
+              "评价": "大",
+              "正负面情绪": "正面"
+            },
+            {
+              "对象": "操控",
+              "属性": "驾驶感受",
+              "评价": "不错",
+              "正负面情绪": "正面"
+            }
+          ],
+          "extraction_success": true,
+          "extraction_error": null
+        }
+      ],
+      "total_segments": 2,
+      "extraction_success": 2,
+      "total_keywords": 3,
+      "original_content": "这是一条测试评论内容，用于验证批处理功能。车的空间很大，驾驶感受不错。"
+    },
+    {
+      "content_id": "test_002",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "外观设计时尚，内饰做工精细，油耗表现良好。",
+          "start_index": 0,
+          "end_index": 21,
+          "keywords": [
+            {
+              "对象": "外观",
+              "属性": "设计",
+              "评价": "时尚",
+              "正负面情绪": "正面"
+            },
+            {
+              "对象": "内饰",
+              "属性": "做工",
+              "评价": "精细",
+              "正负面情绪": "正面"
+            },
+            {
+              "对象": "油耗",
+              "属性": "表现",
+              "评价": "良好",
+              "正负面情绪": "正面"
+            }
+          ],
+          "extraction_success": true,
+          "extraction_error": null
+        }
+      ],
+      "total_segments": 1,
+      "extraction_success": 1,
+      "total_keywords": 3,
+      "original_content": "外观设计时尚，内饰做工精细，油耗表现良好。"
+    },
+    {
+      "content_id": "test_003",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "动力充沛，操控性好，性价比高。",
+          "start_index": 0,
+          "end_index": 15,
+          "keywords": [
+            {
+              "对象": "动力",
+              "属性": "充沛",
+              "评价": "好",
+              "正负面情绪": "正面"
+            },
+            {
+              "对象": "操控",
+              "属性": "性好",
+              "评价": "好",
+              "正负面情绪": "正面"
+            },
+            {
+              "对象": "价格",
+              "属性": "性价比",
+              "评价": "高",
+              "正负面情绪": "正面"
+            }
+          ],
+          "extraction_success": true,
+          "extraction_error": null
+        }
+      ],
+      "total_segments": 1,
+      "extraction_success": 1,
+      "total_keywords": 3,
+      "original_content": "动力充沛，操控性好，性价比高。"
+    }
+  ]
+}

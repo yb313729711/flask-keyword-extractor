@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETL功能测试页面</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 5px;
+        }
+        .btn {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            background: #3498db;
+            color: white;
+        }
+        .btn:hover {
+            background: #2980b9;
+        }
+        .btn-success {
+            background: #2ecc71;
+        }
+        .btn-success:hover {
+            background: #27ae60;
+        }
+        .btn-danger {
+            background: #e74c3c;
+        }
+        .btn-danger:hover {
+            background: #c0392b;
+        }
+        input, select, textarea {
+            padding: 8px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        textarea {
+            width: 100%;
+            min-height: 100px;
+            font-family: monospace;
+        }
+        .result {
+            margin-top: 10px;
+            padding: 15px;
+            background: #ecf0f1;
+            border-radius: 5px;
+            white-space: pre-wrap;
+            word-break: break-all;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .success {
+            background: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .status-ok {
+            background: #d4edda;
+            color: #155724;
+        }
+        .status-fail {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #3498db;
+            color: white;
+        }
+        .code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 ETL功能测试页面</h1>
+
+        <!-- API状态检查 -->
+        <h2>1. API状态检查</h2>
+        <div class="test-section">
+            <button class="btn" onclick="checkAPIStatus()">检查API状态</button>
+            <div id="apiStatus" class="result"></div>
+        </div>
+
+        <!-- 数据库状态 -->
+        <h2>2. 数据库状态</h2>
+        <div class="test-section">
+            <button class="btn" onclick="checkDatabase()">查询数据库记录</button>
+            <div id="dbStatus" class="result"></div>
+        </div>
+
+        <!-- 测试JSON上传 -->
+        <h2>3. 测试JSON上传</h2>
+        <div class="test-section">
+            <label>选择渠道：</label>
+            <select id="testChannel">
+                <option value="autohome">汽车之家</option>
+                <option value="dongchedi">懂车帝</option>
+            </select>
+            <br><br>
+            <label>选择测试JSON文件：</label>
+            <input type="file" id="testJsonFile" accept=".json">
+            <br><br>
+            <button class="btn btn-success" onclick="testUpload()">上传并处理</button>
+            <div id="uploadResult" class="result"></div>
+        </div>
+
+        <!-- 粘贴错误信息 -->
+        <h2>4. 粘贴错误信息</h2>
+        <div class="test-section">
+            <p>请在这里粘贴浏览器控制台或Network标签中的错误信息：</p>
+            <textarea id="errorInfo" placeholder="粘贴错误信息..."></textarea>
+            <br><br>
+            <button class="btn btn-danger" onclick="submitError()">提交错误信息</button>
+            <div id="errorSubmit" class="result"></div>
+        </div>
+
+        <!-- 完整测试流程 -->
+        <h2>5. 完整ETL测试</h2>
+        <div class="test-section">
+            <button class="btn" onclick="runFullTest()">运行完整测试</button>
+            <div id="fullTest" class="result"></div>
+        </div>
+
+        <!-- 控制台日志 -->
+        <h2>6. 实时日志</h2>
+        <div class="test-section">
+            <button class="btn" onclick="clearLog()">清空日志</button>
+            <div id="realtimeLog" class="result code" style="min-height: 200px;"></div>
+        </div>
+    </div>
+
+    <script>
+        // 日志函数
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('realtimeLog');
+            const timestamp = new Date().toLocaleTimeString();
+            const colorMap = {
+                'info': '#3498db',
+                'success': '#2ecc71',
+                'error': '#e74c3c',
+                'warn': '#f39c12'
+            };
+            logDiv.innerHTML += `<div style="color: ${colorMap[type]}">[${timestamp}] ${message}</div>`;
+            logDiv.scrollTop = logDiv.scrollHeight;
+            console.log(`[${type.toUpperCase()}] ${message}`);
+        }
+
+        function clearLog() {
+            document.getElementById('realtimeLog').innerHTML = '';
+            log('日志已清空', 'info');
+        }
+
+        // 1. 检查API状态
+        async function checkAPIStatus() {
+            const resultDiv = document.getElementById('apiStatus');
+            resultDiv.innerHTML = '检查中...';
+            log('开始检查API状态...', 'info');
+
+            const endpoints = [
+                { name: '主页', url: '/' },
+                { name: 'ETL上传API', url: '/api/etl/upload' },
+                { name: 'ETL处理API', url: '/api/etl/process' },
+                { name: '下载API', url: '/download/test.xlsx' }
+            ];
+
+            let results = [];
+            for (const endpoint of endpoints) {
+                try {
+                    const response = await fetch(endpoint.url, { method: endpoint.url === '/' ? 'GET' : 'POST' });
+                    results.push({
+                        name: endpoint.name,
+                        url: endpoint.url,
+                        status: response.status,
+                        ok: response.ok
+                    });
+                    log(`${endpoint.name}: ${response.status}`, response.ok ? 'success' : 'warn');
+                } catch (error) {
+                    results.push({
+                        name: endpoint.name,
+                        url: endpoint.url,
+                        status: 'ERROR',
+                        ok: false,
+                        error: error.message
+                    });
+                    log(`${endpoint.name}: ${error.message}`, 'error');
+                }
+            }
+
+            let html = '<table><tr><th>API</th><th>URL</th><th>状态</th></tr>';
+            results.forEach(r => {
+                const statusClass = r.ok ? 'status-ok' : 'status-fail';
+                html += `<tr>
+                    <td>${r.name}</td>
+                    <td><code>${r.url}</code></td>
+                    <td><span class="status ${statusClass}">${r.status}</span></td>
+                </tr>`;
+            });
+            html += '</table>';
+
+            resultDiv.innerHTML = html;
+            resultDiv.className = 'result ' + (results.every(r => r.ok) ? 'success' : 'error');
+        }
+
+        // 2. 检查数据库
+        async function checkDatabase() {
+            const resultDiv = document.getElementById('dbStatus');
+            resultDiv.innerHTML = '查询中...';
+            log('查询数据库状态...', 'info');
+
+            try {
+                // 直接查询ETL数据库记录
+                const response = await fetch('/api/etl/check_db');
+                const data = await response.json();
+
+                if (!data.success) {
+                    throw new Error(data.error || '查询失败');
+                }
+
+                log(`数据库记录总数: ${data.total}`, 'success');
+
+                let html = '<h3>✅ 数据库统计</h3>';
+                html += `<p><strong>数据库路径:</strong> ${data.db_path}</p>`;
+                html += `<p><strong>总记录数:</strong> ${data.total}</p>`;
+
+                if (data.by_channel) {
+                    html += '<h4>按渠道统计:</h4><ul>';
+                    for (const [channel, count] of Object.entries(data.by_channel)) {
+                        html += `<li>${channel}: ${count}条</li>`;
+                    }
+                    html += '</ul>';
+                }
+
+                if (data.recent_records && data.recent_records.length > 0) {
+                    html += '<h4>最近5条记录:</h4><table>';
+                    html += '<tr><th>koubei_id</th><th>渠道</th><th>标题</th></tr>';
+                    data.recent_records.forEach(r => {
+                        html += `<tr>
+                            <td>${r.koubei_id}</td>
+                            <td>${r.channel}</td>
+                            <td>${r.title ? r.title.substring(0, 30) + '...' : '-'}</td>
+                        </tr>`;
+                    });
+                    html += '</table>';
+                }
+
+                resultDiv.innerHTML = html;
+                resultDiv.className = 'result success';
+            } catch (error) {
+                resultDiv.innerHTML = `错误: ${error.message}`;
+                resultDiv.className = 'result error';
+                log(`数据库查询失败: ${error.message}`, 'error');
+            }
+        }
+
+        // 3. 测试上传
+        async function testUpload() {
+            const resultDiv = document.getElementById('uploadResult');
+            const fileInput = document.getElementById('testJsonFile');
+            const channel = document.getElementById('testChannel').value;
+
+            if (!fileInput.files[0]) {
+                alert('请选择JSON文件');
+                return;
+            }
+
+            log(`准备上传文件: ${fileInput.files[0].name}, 渠道: ${channel}`, 'info');
+            resultDiv.innerHTML = '上传中...';
+
+            try {
+                // 1. 上传文件
+                const formData = new FormData();
+                formData.append('json_files', fileInput.files[0]);
+                formData.append('channel', channel);
+
+                const uploadRes = await fetch('/api/etl/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                const uploadData = await uploadRes.json();
+
+                if (!uploadData.success) {
+                    throw new Error(uploadData.error);
+                }
+
+                log(`文件上传成功: ${uploadData.upload_id}`, 'success');
+
+                // 2. 开始处理
+                const processRes = await fetch('/api/etl/process', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        upload_id: uploadData.upload_id,
+                        channel: channel,
+                        options: { skip_existing: true }
+                    })
+                });
+                const processData = await processRes.json();
+
+                if (!processData.success) {
+                    throw new Error(processData.error);
+                }
+
+                const etlId = processData.etl_id;
+                log(`ETL任务启动: ${etlId}`, 'success');
+
+                // 3. 监控进度
+                resultDiv.innerHTML = '处理中，监控进度...';
+                await monitorProgress(etlId, resultDiv);
+
+            } catch (error) {
+                resultDiv.innerHTML = `错误: ${error.message}`;
+                resultDiv.className = 'result error';
+                log(`测试失败: ${error.message}`, 'error');
+            }
+        }
+
+        // 监控ETL进度
+        async function monitorProgress(etlId, resultDiv) {
+            const maxAttempts = 30; // 最多等30秒
+            let attempts = 0;
+
+            while (attempts < maxAttempts) {
+                try {
+                    const response = await fetch(`/api/etl_progress/${etlId}`);
+                    const progress = await response.json();
+
+                    if (progress.error) {
+                        throw new Error(progress.error);
+                    }
+
+                    log(`进度: ${progress.processed_files || 0}/${progress.total_files || 0}, 状态: ${progress.status}`, 'info');
+
+                    if (progress.status === 'completed') {
+                        let html = `<h3>✅ 处理完成</h3>`;
+                        html += `<p>成功: ${progress.success_count || 0}</p>`;
+                        html += `<p>跳过: ${progress.skip_count || 0}</p>`;
+                        html += `<p>失败: ${progress.fail_count || 0}</p>`;
+
+                        if (progress.export_file) {
+                            html += `<h4>📊 Excel导出</h4>`;
+                            html += `<p>文件: ${progress.export_file}</p>`;
+                            html += `<a href="${progress.download_url}" class="btn btn-success" download>下载Excel</a>`;
+                        }
+
+                        resultDiv.innerHTML = html;
+                        resultDiv.className = 'result success';
+                        log('ETL处理完成！', 'success');
+                        return;
+                    }
+
+                    if (progress.status === 'failed') {
+                        throw new Error(progress.error || '处理失败');
+                    }
+
+                    await new Promise(resolve => setTimeout(resolve, 1000));
+                    attempts++;
+                } catch (error) {
+                    resultDiv.innerHTML = `错误: ${error.message}`;
+                    resultDiv.className = 'result error';
+                    log(`进度监控失败: ${error.message}`, 'error');
+                    return;
+                }
+            }
+
+            resultDiv.innerHTML = '超时，请检查后台日志';
+            resultDiv.className = 'result error';
+        }
+
+        // 4. 提交错误信息
+        function submitError() {
+            const errorText = document.getElementById('errorInfo').value;
+            const resultDiv = document.getElementById('errorSubmit');
+
+            if (!errorText.trim()) {
+                alert('请输入错误信息');
+                return;
+            }
+
+            log('收到错误信息:', 'error');
+            log(errorText, 'error');
+
+            resultDiv.innerHTML = `
+                <h3>✅ 错误信息已记录</h3>
+                <p><strong>时间:</strong> ${new Date().toLocaleString()}</p>
+                <p><strong>内容:</strong></p>
+                <pre>${errorText}</pre>
+                <p>请将此信息复制并发送给开发者</p>
+            `;
+            resultDiv.className = 'result info';
+        }
+
+        // 5. 完整测试
+        async function runFullTest() {
+            const resultDiv = document.getElementById('fullTest');
+            resultDiv.innerHTML = '运行中...';
+            log('开始完整测试流程...', 'info');
+
+            const steps = [
+                { name: '检查API状态', fn: checkAPIStatus },
+                { name: '检查数据库', fn: checkDatabase }
+            ];
+
+            for (const step of steps) {
+                log(`执行: ${step.name}`, 'info');
+                await step.fn();
+                await new Promise(resolve => setTimeout(resolve, 1000));
+            }
+
+            resultDiv.innerHTML = '<h3>✅ 基础测试完成</h3><p>请手动测试JSON上传功能</p>';
+            resultDiv.className = 'result success';
+            log('完整测试流程结束', 'success');
+        }
+
+        // 页面加载时初始化
+        window.onload = function() {
+            log('测试页面加载完成', 'success');
+            log('当前时间: ' + new Date().toLocaleString(), 'info');
+            log('页面URL: ' + window.location.href, 'info');
+        };
+    </script>
+</body>
+</html>

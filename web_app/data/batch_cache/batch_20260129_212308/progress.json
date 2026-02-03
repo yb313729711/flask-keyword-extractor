@@ -1,0 +1,12 @@
+{
+  "batch_id": "batch_20260129_212308",
+  "total_count": 6,
+  "processed_count": 0,
+  "success_count": 0,
+  "failed_count": 0,
+  "start_time": "2026-01-29T21:23:08.657759",
+  "last_update_time": "2026-01-29T21:23:08.657759",
+  "status": "processing",
+  "batches": [],
+  "failed_items": []
+}

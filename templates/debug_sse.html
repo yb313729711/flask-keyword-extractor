@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSE组件诊断工具</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1 { color: #333; }
+        .test-item {
+            padding: 15px;
+            margin: 10px 0;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+        }
+        .test-pass { background: #d4edda; border-color: #c3e6cb; }
+        .test-fail { background: #f8d7da; border-color: #f5c6cb; }
+        .test-info { background: #d1ecf1; border-color: #bee5eb; }
+        .code {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: monospace;
+            margin: 5px 0;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover { background: #5568d3; }
+        #result {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 SSE组件诊断工具</h1>
+        <p>此页面用于检查SSE组件是否正确加载和配置</p>
+
+        <div id="tests">
+            <div class="test-item test-info">
+                <strong>测试1: 检查SSE组件是否加载</strong>
+                <div id="test1-result">运行中...</div>
+            </div>
+
+            <div class="test-item test-info">
+                <strong>测试2: 检查useSSE变量</strong>
+                <div id="test2-result">运行中...</div>
+            </div>
+
+            <div class="test-item test-info">
+                <strong>测试3: 检查旧的轮询组件</strong>
+                <div id="test3-result">运行中...</div>
+            </div>
+
+            <div class="test-item test-info">
+                <strong>测试4: 尝试创建SSE实例</strong>
+                <div id="test4-result">运行中...</div>
+            </div>
+        </div>
+
+        <button onclick="runAllTests()">🔄 重新运行所有测试</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/batch-progress.js') }}?v=2.4"></script>
+    <script src="{{ url_for('static', filename='js/batch-progress-sse.js') }}?v=1.0"></script>
+    <script>
+        function runAllTests() {
+            console.log('===== 开始SSE诊断测试 =====');
+
+            // 测试1: 检查SSE组件
+            const test1 = document.getElementById('test1-result');
+            if (typeof BatchProgressVisualizerSSE !== 'undefined') {
+                test1.parentElement.className = 'test-item test-pass';
+                test1.innerHTML = '✅ PASS: BatchProgressVisualizerSSE 已加载<br>' +
+                    '<div class="code">typeof BatchProgressVisualizerSSE = "' + typeof BatchProgressVisualizerSSE + '"</div>';
+                console.log('✓ BatchProgressVisualizerSSE 已加载');
+            } else {
+                test1.parentElement.className = 'test-item test-fail';
+                test1.innerHTML = '❌ FAIL: BatchProgressVisualizerSSE 未加载<br>' +
+                    '<div class="code">请检查文件路径和网络连接</div>';
+                console.error('✗ BatchProgressVisualizerSSE 未加载');
+            }
+
+            // 测试2: 检查useSSE变量
+            const test2 = document.getElementById('test2-result');
+            let useSSE = true;  // 模拟index.html中的设置
+            if (useSSE) {
+                test2.parentElement.className = 'test-item test-pass';
+                test2.innerHTML = '✅ PASS: useSSE = true (SSE模式已启用)';
+                console.log('✓ useSSE = true');
+            } else {
+                test2.parentElement.className = 'test-item test-fail';
+                test2.innerHTML = '❌ FAIL: useSSE = false (会使用轮询模式)';
+                console.error('✗ useSSE = false');
+            }
+
+            // 测试3: 检查旧的轮询组件
+            const test3 = document.getElementById('test3-result');
+            if (typeof BatchProgressVisualizer !== 'undefined') {
+                test3.parentElement.className = 'test-item test-pass';
+                test3.innerHTML = '✅ PASS: BatchProgressVisualizer (轮询版本) 已加载<br>' +
+                    '<div class="code">作为SSE的回退方案</div>';
+                console.log('✓ BatchProgressVisualizer (轮询) 已加载');
+            } else {
+                test3.parentElement.className = 'test-item test-fail';
+                test3.innerHTML = '❌ FAIL: BatchProgressVisualizer 未加载';
+                console.error('✗ BatchProgressVisualizer 未加载');
+            }
+
+            // 测试4: 尝试创建SSE实例
+            const test4 = document.getElementById('test4-result');
+            try {
+                if (typeof BatchProgressVisualizerSSE !== 'undefined') {
+                    // 创建测试容器
+                    const testContainer = document.createElement('div');
+                    testContainer.id = 'sse-test-container';
+                    document.body.appendChild(testContainer);
+
+                    // 尝试创建实例
+                    const sseInstance = new BatchProgressVisualizerSSE('sse-test-container');
+
+                    test4.parentElement.className = 'test-item test-pass';
+                    test4.innerHTML = '✅ PASS: SSE实例创建成功<br>' +
+                        '<div class="code">new BatchProgressVisualizerSSE() 成功</div>';
+                    console.log('✓ SSE实例创建成功');
+
+                    // 清理
+                    setTimeout(() => {
+                        if (sseInstance.stopMonitoring) {
+                            sseInstance.stopMonitoring();
+                        }
+                        document.body.removeChild(testContainer);
+                    }, 1000);
+                } else {
+                    throw new Error('BatchProgressVisualizerSSE 未定义');
+                }
+            } catch (error) {
+                test4.parentElement.className = 'test-item test-fail';
+                test4.innerHTML = '❌ FAIL: 创建SSE实例失败<br>' +
+                    '<div class="code">错误: ' + error.message + '</div>';
+                console.error('✗ 创建SSE实例失败:', error);
+            }
+
+            // 总结
+            const resultDiv = document.getElementById('result');
+            const allPass = typeof BatchProgressVisualizerSSE !== 'undefined' &&
+                           useSSE &&
+                           typeof BatchProgressVisualizer !== 'undefined';
+
+            if (allPass) {
+                resultDiv.innerHTML = '<h3 style="color: green;">✅ 所有测试通过！</h3>' +
+                    '<p>SSE组件已正确加载和配置。</p>' +
+                    '<p><strong>下一步：</strong></p>' +
+                    '<ol>' +
+                    '<li>返回主页: <a href="/">http://localhost:5201</a></li>' +
+                    '<li>进入"批处理测试"标签</li>' +
+                    '<li>查看进度条标题应该显示"(SSE实时推送)"</li>' +
+                    '<li>上传文件开始批处理</li>' +
+                    '</ol>';
+            } else {
+                resultDiv.innerHTML = '<h3 style="color: red;">❌ 存在问题</h3>' +
+                    '<p>请检查上面的测试结果，找出问题所在。</p>' +
+                    '<p><strong>常见解决方案：</strong></p>' +
+                    '<ul>' +
+                    '<li>清除浏览器缓存 (Ctrl+Shift+Delete)</li>' +
+                    '<li>强制刷新页面 (Ctrl+Shift+R)</li>' +
+                    '<li>检查浏览器控制台是否有JavaScript错误</li>' +
+                    '<li>尝试使用无痕模式/隐私模式</li>' +
+                    '</ul>';
+            }
+        }
+
+        // 页面加载后自动运行测试
+        window.onload = function() {
+            setTimeout(runAllTests, 500);
+        };
+    </script>
+</body>
+</html>

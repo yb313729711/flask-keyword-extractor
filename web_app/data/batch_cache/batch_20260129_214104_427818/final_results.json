@@ -1,0 +1,75 @@
+{
+  "batch_id": "batch_20260129_214104_427818",
+  "total_count": 3,
+  "merge_time": "2026-01-29T21:41:29.694349",
+  "results": [
+    {
+      "content_id": "test_001",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "这是一条测试评论内容，用于验证批处理功能。",
+          "start_index": 0,
+          "end_index": 21,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车的空间很大，驾驶感受不错。",
+          "start_index": 21,
+          "end_index": 35,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 2,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "这是一条测试评论内容，用于验证批处理功能。车的空间很大，驾驶感受不错。"
+    },
+    {
+      "content_id": "test_002",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "外观设计时尚，内饰做工精细，油耗表现良好。",
+          "start_index": 0,
+          "end_index": 21,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 1,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "外观设计时尚，内饰做工精细，油耗表现良好。"
+    },
+    {
+      "content_id": "test_003",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "动力充沛，操控性好，性价比高。",
+          "start_index": 0,
+          "end_index": 15,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 1,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "动力充沛，操控性好，性价比高。"
+    }
+  ]
+}

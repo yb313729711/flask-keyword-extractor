@@ -1,0 +1,841 @@
+{
+  "batch_num": 1,
+  "start_index": 0,
+  "end_index": 6,
+  "count": 6,
+  "timestamp": "2026-01-29T21:37:49.949523",
+  "results": [
+    {
+      "content_id": "5702899",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "别克至境L7，合资新能源转型的诚意之作 最近正打算换辆新能源车，听朋友说别克也推出了新能源车型，其中的至境L7更是被称作合资品牌转型新能源的代表作，这让我充满了好奇。",
+          "start_index": 0,
+          "end_index": 83,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "国庆假期前，我和家人在返程途中顺路去了别克4S店，对这款车进行了静态体验。",
+          "start_index": 84,
+          "end_index": 121,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: 'ascii' codec can't encode characters in position 17-22: ordinal not in range(128)"
+        },
+        {
+          "text": "体验下来，最让我满意的就是它的外观设计和舒适性配置上的诚意，完全超出预期。",
+          "start_index": 121,
+          "end_index": 158,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "外观上，它彻底摆脱了别克老款燃油车的设计风格，整体造型利落又大气，颜值很出众。",
+          "start_index": 159,
+          "end_index": 198,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "配置方面让人感受到满满的诚意：车内的Nappa真皮座椅触感细腻柔软，上手摸的瞬间就很有质感；",
+          "start_index": 199,
+          "end_index": 245,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "以往很多车型的后排配置都比较敷衍，大多只有前排才会配备座椅加热、通风和按摩功能，但这款车的后排座椅同样全套配齐了这些功能。",
+          "start_index": 296,
+          "end_index": 357,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "无论是科技配置还是舒适性设计，都能让人清晰感受到别克在这款新能源车型上投入的十足诚意。",
+          "start_index": 357,
+          "end_index": 400,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "后排空间不算宽敞，要是坐仨成年人，中间的人估计腿得稍微蜷着点，长时间坐会觉得有点挤。",
+          "start_index": 401,
+          "end_index": 443,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "中控那块屏幕看着中规中矩，没什么让人眼前一亮的设计，车机系统用着也一般，点个功能得等半秒才反应过来，偶尔还会慢一拍，算不上流畅顺手。",
+          "start_index": 444,
+          "end_index": 510,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "体验了一下前排空间，销售小哥身高180cm调整好坐姿，头部约一拳多、腿部也能自然伸展，空间够用切有富余。",
+          "start_index": 511,
+          "end_index": 563,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "后排空间稍有局促，可能溜背的造型有点影响，\n180cm的个头坐后排，头部仅一拳，坐直易顶头；",
+          "start_index": 564,
+          "end_index": 610,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "前排正常位置下，腿部空间不算宽敞，再就是感觉后排坐垫偏短，膝盖内侧悬空，成年人长时间坐容易累；",
+          "start_index": 610,
+          "end_index": 657,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "比起我们开惯了SUV的人来说少了那种空旷舒展感。",
+          "start_index": 657,
+          "end_index": 681,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "后备箱的深度是大亮点，目测放下露营桌椅等长条大件也能直着放，就是开口不算宽，拿内侧物品得探身，日常通勤或短途自驾的储物需求基本能满足。",
+          "start_index": 682,
+          "end_index": 749,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "新车刚到店，还没有试驾车，不过我作为理想L6的车主，对增程式车型深有了解，顶配车型的“逍遥智行”辅助驾驶系统是大亮点，全车装了28个感知设备，包括激光雷达、毫米波雷达和摄像头，能全方位监测周围环境。",
+          "start_index": 750,
+          "end_index": 849,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "高速上如果开着它，遇到前车加塞会平缓减速，不会急刹；",
+          "start_index": 849,
+          "end_index": 875,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "需要并线时，能自己判断时机，操作流畅估计会像老司机一样开车的驾驶感受。",
+          "start_index": 875,
+          "end_index": 910,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "泊车更是新手福音，支持“不停车一键泊入”，就算是狭窄侧方车位或断头路车位，启动功能后车辆能自己精准停好，不用人动手操作。",
+          "start_index": 911,
+          "end_index": 971,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "激活后能选舒适、标准、运动三种驾驶风格，还会通过方向盘和视线传感器监测驾驶员状态，确保安全。",
+          "start_index": 971,
+          "end_index": 1017,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "至境L7作为增程式车型，它纯电续航能到302公里，日常通勤代步完全够用，就算跑长途，综合续航超过1400公里，不用总担心没电加油的问题。",
+          "start_index": 1018,
+          "end_index": 1086,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "这车彻底抛弃了别克老油车的样子，前脸是典型的新能源风格，用了封闭式格栅，看着很简洁规整。",
+          "start_index": 1087,
+          "end_index": 1131,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: 'ascii' codec can't encode characters in position 9-11: ordinal not in range(128)"
+        },
+        {
+          "text": "上面配了“银河星空展翼”大灯，灯组造型修长，内部有类似星空的点阵式光源；",
+          "start_index": 1131,
+          "end_index": 1167,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "引擎盖上有几道凌厉的筋线，从车头延伸到两侧，搭配下方带镀铬装饰的进气口，既显科技感又有运动张力。",
+          "start_index": 1167,
+          "end_index": 1215,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车身侧面线条很流畅，采用了溜背造型，车顶弧线从头部自然滑向车尾，有点轿跑的动感范儿。",
+          "start_index": 1216,
+          "end_index": 1258,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车门是无框设计，搭配隐藏式电动门把手，不仅看着时尚，还能降低风阻。",
+          "start_index": 1258,
+          "end_index": 1291,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车窗边框做了高亮黑化处理，和车身颜色形成反差，再加上贯穿车身的腰线，让5米多长的车身显得更修长，3米的轴距也让整车体态很舒展。",
+          "start_index": 1292,
+          "end_index": 1355,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车尾最显眼的是贯穿式的“星轨浮光展翼”尾灯，呈现出流动效果；",
+          "start_index": 1356,
+          "end_index": 1386,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车顶末端有微微上翘的小鸭尾扰流板，配合熏黑处理的牌照区域和后包围，运动氛围很足，排气则做成了隐藏式，保持了尾部的简约感。",
+          "start_index": 1386,
+          "end_index": 1446,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "展车是19英寸轮毂，采用旋转花瓣式设计，造型挺别致，视觉效果动感又高级。",
+          "start_index": 1447,
+          "end_index": 1483,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "坐进车内，触手可及多为软质材料，座椅真皮细腻，车顶、门板用翻毛皮，搭配金属/实木饰板，豪华感、科技感及做工在线。",
+          "start_index": 1484,
+          "end_index": 1540,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "搭配定制香氛系统，一开门就能闻到淡淡的香味，高级感直接拉满。",
+          "start_index": 1540,
+          "end_index": 1570,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "中控那块屏幕很吸睛，尺寸够大，画面显示得清清楚楚，屏幕和周围的饰板衔接得很规整，没什么缝隙，看着挺精致。",
+          "start_index": 1571,
+          "end_index": 1623,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "不过车内实体按键不多，空调、导航这些功能大多得在屏幕上操作，刚上手得花点时间适应。",
+          "start_index": 1623,
+          "end_index": 1664,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "扶手上还嵌了小屏幕，能调后排空调温度、切换音乐，不用喊前排帮忙，自己操作很方便。",
+          "start_index": 1696,
+          "end_index": 1736,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "别克至境L7共有5款车型，官方指导价为17.39-21.99万元，限时权益价为16.99-21.59万元。",
+          "start_index": 1737,
+          "end_index": 1790,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "我看的展车是顶配车型艾维亚指导价21.99万元，限时权益价21.59 万元。",
+          "start_index": 1790,
+          "end_index": 1828,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "智行礼：购买尊享逍遥智行版及以上车型，可享价值30,000元的逍遥智行辅助驾驶终身使用权。",
+          "start_index": 1895,
+          "end_index": 1940,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "总结\n至境L7算是别克向新能源转型的诚意之作，座椅舒适性和核心智能化配置上都对得起这个价位，追求合资品牌可靠性和长续航的话，这车值得一看，建议大家还是去店里亲自坐一坐，毕竟每个人对细节的接受度不一样。",
+          "start_index": 1942,
+          "end_index": 2042,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "配置堆得实在：NAPPA真皮座椅摸着手感特细腻，前排通风、加热、按摩功能全配齐，合资首款副驾双120°零重力座椅，靠背能大角度放倒，像躺在云端一样放松，还能用语音或按键控制开闭。",
+          "start_index": 2043,
+          "end_index": 2132,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "后排座椅也带电动调节，加热、通风、按摩功能都有，长途坐久了也能缓解疲劳。",
+          "start_index": 2132,
+          "end_index": 2168,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "座舱里的视听配置很舍得下本，同级首发27扬声器音响系统，连头枕里都有喇叭，而且四个座位的头枕音响能分区控制，主驾听导航不影响其他人听歌，这些配置诚意满满，智能化体验可以给个满分💯。",
+          "start_index": 2169,
+          "end_index": 2259,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 41,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "别克至境L7，合资新能源转型的诚意之作 最近正打算换辆新能源车，听朋友说别克也推出了新能源车型，其中的至境L7更是被称作合资品牌转型新能源的代表作，这让我充满了好奇。\n国庆假期前，我和家人在返程途中顺路去了别克4S店，对这款车进行了静态体验。体验下来，最让我满意的就是它的外观设计和舒适性配置上的诚意，完全超出预期。\n外观上，它彻底摆脱了别克老款燃油车的设计风格，整体造型利落又大气，颜值很出众。\n配置方面让人感受到满满的诚意：车内的Nappa真皮座椅触感细腻柔软，上手摸的瞬间就很有质感；前排座椅不仅配齐了通风、加热、按摩功能，副驾还搭载了零重力座椅，搭配可调节腿托，乘坐舒适度直接拉满。\n以往很多车型的后排配置都比较敷衍，大多只有前排才会配备座椅加热、通风和按摩功能，但这款车的后排座椅同样全套配齐了这些功能。无论是科技配置还是舒适性设计，都能让人清晰感受到别克在这款新能源车型上投入的十足诚意。 后排空间不算宽敞，要是坐仨成年人，中间的人估计腿得稍微蜷着点，长时间坐会觉得有点挤。\n中控那块屏幕看着中规中矩，没什么让人眼前一亮的设计，车机系统用着也一般，点个功能得等半秒才反应过来，偶尔还会慢一拍，算不上流畅顺手。 体验了一下前排空间，销售小哥身高180cm调整好坐姿，头部约一拳多、腿部也能自然伸展，空间够用切有富余。\n后排空间稍有局促，可能溜背的造型有点影响，\n180cm的个头坐后排，头部仅一拳，坐直易顶头；前排正常位置下，腿部空间不算宽敞，再就是感觉后排坐垫偏短，膝盖内侧悬空，成年人长时间坐容易累；比起我们开惯了SUV的人来说少了那种空旷舒展感。\n后备箱的深度是大亮点，目测放下露营桌椅等长条大件也能直着放，就是开口不算宽，拿内侧物品得探身，日常通勤或短途自驾的储物需求基本能满足。 新车刚到店，还没有试驾车，不过我作为理想L6的车主，对增程式车型深有了解，顶配车型的“逍遥智行”辅助驾驶系统是大亮点，全车装了28个感知设备，包括激光雷达、毫米波雷达和摄像头，能全方位监测周围环境。高速上如果开着它，遇到前车加塞会平缓减速，不会急刹；需要并线时，能自己判断时机，操作流畅估计会像老司机一样开车的驾驶感受。\n泊车更是新手福音，支持“不停车一键泊入”，就算是狭窄侧方车位或断头路车位，启动功能后车辆能自己精准停好，不用人动手操作。激活后能选舒适、标准、运动三种驾驶风格，还会通过方向盘和视线传感器监测驾驶员状态，确保安全。 至境L7作为增程式车型，它纯电续航能到302公里，日常通勤代步完全够用，就算跑长途，综合续航超过1400公里，不用总担心没电加油的问题。 这车彻底抛弃了别克老油车的样子，前脸是典型的新能源风格，用了封闭式格栅，看着很简洁规整。上面配了“银河星空展翼”大灯，灯组造型修长，内部有类似星空的点阵式光源；引擎盖上有几道凌厉的筋线，从车头延伸到两侧，搭配下方带镀铬装饰的进气口，既显科技感又有运动张力。\n车身侧面线条很流畅，采用了溜背造型，车顶弧线从头部自然滑向车尾，有点轿跑的动感范儿。车门是无框设计，搭配隐藏式电动门把手，不仅看着时尚，还能降低风阻。\n车窗边框做了高亮黑化处理，和车身颜色形成反差，再加上贯穿车身的腰线，让5米多长的车身显得更修长，3米的轴距也让整车体态很舒展。\n车尾最显眼的是贯穿式的“星轨浮光展翼”尾灯，呈现出流动效果；车顶末端有微微上翘的小鸭尾扰流板，配合熏黑处理的牌照区域和后包围，运动氛围很足，排气则做成了隐藏式，保持了尾部的简约感。\n展车是19英寸轮毂，采用旋转花瓣式设计，造型挺别致，视觉效果动感又高级。 坐进车内，触手可及多为软质材料，座椅真皮细腻，车顶、门板用翻毛皮，搭配金属/实木饰板，豪华感、科技感及做工在线。搭配定制香氛系统，一开门就能闻到淡淡的香味，高级感直接拉满。\n中控那块屏幕很吸睛，尺寸够大，画面显示得清清楚楚，屏幕和周围的饰板衔接得很规整，没什么缝隙，看着挺精致。不过车内实体按键不多，空调、导航这些功能大多得在屏幕上操作，刚上手得花点时间适应。\n后排中央扶手设计得挺贴心，放下来后能托住胳膊，胳膊肘不用悬空。扶手上还嵌了小屏幕，能调后排空调温度、切换音乐，不用喊前排帮忙，自己操作很方便。 别克至境L7共有5款车型，官方指导价为17.39-21.99万元，限时权益价为16.99-21.59万元。我看的展车是顶配车型艾维亚指导价21.99万元，限时权益价21.59 万元。\n除了青岛地区的4000元现金优惠外，别克至境L7还有以下价格政策：\n限时权益：在10月31日前下定可享1000抵5000的现金礼。\n智行礼：购买尊享逍遥智行版及以上车型，可享价值30,000元的逍遥智行辅助驾驶终身使用权。\n\n总结\n至境L7算是别克向新能源转型的诚意之作，座椅舒适性和核心智能化配置上都对得起这个价位，追求合资品牌可靠性和长续航的话，这车值得一看，建议大家还是去店里亲自坐一坐，毕竟每个人对细节的接受度不一样。 配置堆得实在：NAPPA真皮座椅摸着手感特细腻，前排通风、加热、按摩功能全配齐，合资首款副驾双120°零重力座椅，靠背能大角度放倒，像躺在云端一样放松，还能用语音或按键控制开闭。后排座椅也带电动调节，加热、通风、按摩功能都有，长途坐久了也能缓解疲劳。\n座舱里的视听配置很舍得下本，同级首发27扬声器音响系统，连头枕里都有喇叭，而且四个座位的头枕音响能分区控制，主驾听导航不影响其他人听歌，这些配置诚意满满，智能化体验可以给个满分💯。"
+    },
+    {
+      "content_id": "5706274",
+      "success": true,
+      "channel": "autohome",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "合资车的新标杆 首先性价比拉满了，因为试驾的是艾维亚版本的。",
+          "start_index": 0,
+          "end_index": 30,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "目前世面上该有的这台车全有了，而且入门只要16.99万，提供了越级的配置和体验。",
+          "start_index": 30,
+          "end_index": 70,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "👍 ​动力强劲且持久​：亏电性能无损，续航里程长，无里程焦虑。",
+          "start_index": 71,
+          "end_index": 102,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "👍 ​驾乘舒适高级​：底盘滤震优秀，座椅舒适，空间宽敞，静谧性好。",
+          "start_index": 103,
+          "end_index": 136,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "👍 ​智能配置实用​：辅助驾驶达到第一梯队水平，智能泊车功能强大。",
+          "start_index": 137,
+          "end_index": 170,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "智能驾驶细节​：在极端复杂路况下（如避让公交车、斑马线行人交互），策略偶尔会显得不够细腻。",
+          "start_index": 171,
+          "end_index": 216,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "但是随着之后的ota升级会越来越丝滑吧。",
+          "start_index": 216,
+          "end_index": 236,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "不过对于我来说，还是自己手握方向盘更有安全感，智驾是个锦上添花的\n天幕隔热​：大面积天幕在夏季可能需要依赖遮阳帘。",
+          "start_index": 236,
+          "end_index": 293,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "不过厂家好像买车送遮阳帘，还是可以的。",
+          "start_index": 293,
+          "end_index": 312,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "本人180，体重190斤。",
+          "start_index": 313,
+          "end_index": 326,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "空间足够后排座椅很舒服，而且后排座椅也能调节。",
+          "start_index": 326,
+          "end_index": 349,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "腿部空间和头部空间还可以。",
+          "start_index": 349,
+          "end_index": 362,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "动力是真的很棒，提速非常快。",
+          "start_index": 363,
+          "end_index": 377,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "而且发动机的噪音控制的很好，驾驶位基本听不到。",
+          "start_index": 377,
+          "end_index": 400,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "传统车企的优势底盘调教的很好，开起来稳健舒适，过颠簸路面时滤震效果出色，过减速带时冲击柔和，车身控制稳定，没有多余的弹跳。",
+          "start_index": 400,
+          "end_index": 461,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "标的是纯电302km续航。",
+          "start_index": 462,
+          "end_index": 475,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "基本按照之前别克的电车来看续航还是挺准的。",
+          "start_index": 475,
+          "end_index": 496,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "就算有打折，在我们这种小城市差不多充一次电也能跑一周甚至10天。",
+          "start_index": 496,
+          "end_index": 528,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "而且可油可电，节假日出去也不用担心充电排队 可能是国产新能源看多了，好看的车太多了。",
+          "start_index": 528,
+          "end_index": 570,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "这款车外观看起来很好看，整体线条也很流畅出挑。",
+          "start_index": 570,
+          "end_index": 593,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "但是不算特别惊艳 白色的内饰和车顶翻毛皮显得很漂亮切上档次。",
+          "start_index": 593,
+          "end_index": 623,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "但是后期打理会费点劲。",
+          "start_index": 623,
+          "end_index": 634,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "没有看到他们其他内饰的车，从网上看到的另外俩内饰图片，如果平常爱干净，就选白色内饰。",
+          "start_index": 634,
+          "end_index": 676,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "如果糙一点就选棕色的哪款吧 别克至境l7作为别克在新能源时代的转型战略车型，基本把当前市面上所有的能拿出来的东西都拿出来了，诚意满满。",
+          "start_index": 676,
+          "end_index": 743,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "原来一直宣传的在20-30w这个区间，现在入门到了16.99万，带智驾版本的18.99万。",
+          "start_index": 743,
+          "end_index": 788,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: 'ascii' codec can't encode characters in position 17-22: ordinal not in range(128)"
+        },
+        {
+          "text": "相对来说还是很有诚意的。",
+          "start_index": 788,
+          "end_index": 800,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "性价比很高 整体上智驾还是不错的，尤其是自动泊车，很快且人不好停的车位他能快速的停好。",
+          "start_index": 800,
+          "end_index": 843,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "路上智驾的那部分因为路况比较复杂，基本还行。",
+          "start_index": 843,
+          "end_index": 865,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "偶尔和行人博弈的过程还是没有特别流畅",
+          "start_index": 865,
+          "end_index": 883,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 29,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "合资车的新标杆 首先性价比拉满了，因为试驾的是艾维亚版本的。目前世面上该有的这台车全有了，而且入门只要16.99万，提供了越级的配置和体验。\n👍 ​动力强劲且持久​：亏电性能无损，续航里程长，无里程焦虑。\n👍 ​驾乘舒适高级​：底盘滤震优秀，座椅舒适，空间宽敞，静谧性好。\n👍 ​智能配置实用​：辅助驾驶达到第一梯队水平，智能泊车功能强大。 智能驾驶细节​：在极端复杂路况下（如避让公交车、斑马线行人交互），策略偶尔会显得不够细腻。但是随着之后的ota升级会越来越丝滑吧。不过对于我来说，还是自己手握方向盘更有安全感，智驾是个锦上添花的\n天幕隔热​：大面积天幕在夏季可能需要依赖遮阳帘。不过厂家好像买车送遮阳帘，还是可以的。 本人180，体重190斤。空间足够后排座椅很舒服，而且后排座椅也能调节。腿部空间和头部空间还可以。 动力是真的很棒，提速非常快。而且发动机的噪音控制的很好，驾驶位基本听不到。传统车企的优势底盘调教的很好，开起来稳健舒适，过颠簸路面时滤震效果出色，过减速带时冲击柔和，车身控制稳定，没有多余的弹跳。 标的是纯电302km续航。基本按照之前别克的电车来看续航还是挺准的。就算有打折，在我们这种小城市差不多充一次电也能跑一周甚至10天。而且可油可电，节假日出去也不用担心充电排队 可能是国产新能源看多了，好看的车太多了。这款车外观看起来很好看，整体线条也很流畅出挑。但是不算特别惊艳 白色的内饰和车顶翻毛皮显得很漂亮切上档次。但是后期打理会费点劲。没有看到他们其他内饰的车，从网上看到的另外俩内饰图片，如果平常爱干净，就选白色内饰。如果糙一点就选棕色的哪款吧 别克至境l7作为别克在新能源时代的转型战略车型，基本把当前市面上所有的能拿出来的东西都拿出来了，诚意满满。原来一直宣传的在20-30w这个区间，现在入门到了16.99万，带智驾版本的18.99万。相对来说还是很有诚意的。性价比很高 整体上智驾还是不错的，尤其是自动泊车，很快且人不好停的车位他能快速的停好。路上智驾的那部分因为路况比较复杂，基本还行。偶尔和行人博弈的过程还是没有特别流畅"
+    },
+    {
+      "content_id": "7573237747406606398",
+      "success": true,
+      "channel": "dongchedi",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "外观】:首先车车回头率特别高，颜值没得说，很帅，溜背＋大屁股。",
+          "start_index": 0,
+          "end_index": 31,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "内饰】:个人很喜欢至境L7艾维亚的真皮座椅，舒服且有质感，还有重力座椅也很不错，适合上班族午休。",
+          "start_index": 31,
+          "end_index": 79,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "能耗】:最近几天使用下来百公里电耗在13~15左右，加上家附近有充电桩，一般6-8毛，算下来成本真的太少了，因为是新手，还得多练，最近跑了六七百公里，如果当初买油车，可能都不敢怎么练车，肉疼\n\n总的来说，至境L7是越来越喜欢，高速底盘稳得一批，跑120一点感觉都没有，太舒服啦，不过车机系统确实得该升级一下，有时候不太聪明的样子，不过我相信后续车机升级就会有更好的表现～”。",
+          "start_index": 79,
+          "end_index": 266,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 3,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "【购车】:家里第一台车，主要城区使用，预算20-25左右，买车的时候对新能源不太信赖，主要看的是合资品牌的油车，比如大众迈腾，大众帕萨特，大众途观L，别克君越艾维亚等，最后再看别克君越艾维亚，看到展厅有一台车叫至境L7，看着外观比较喜欢，当时价格还没有出来，对象说是30万左右，吓得我都没试坐(担心自己动摇超预算)，后面9/28发布后立马就预约了试驾，简直是惊喜\n\n【配置/价格】:公布的艾维亚版本在自己预算内，了解是增程车，对于我们常在市区，偶尔回老家的情况，很适合，而且别克是最早做增程车的，这点更是值得信赖，后面也陆续看了小鹏P7,领克emp10，小米Su 7等，但是从底盘调教，乘坐舒适度等看下来还是最中意至境L7，最后10/12的时候试驾后就下订了，裸车21.59\n\n【外观】:首先车车回头率特别高，颜值没得说，很帅，溜背＋大屁股\n【内饰】:个人很喜欢至境L7艾维亚的真皮座椅，舒服且有质感，还有重力座椅也很不错，适合上班族午休\n【能耗】:最近几天使用下来百公里电耗在13~15左右，加上家附近有充电桩，一般6-8毛，算下来成本真的太少了，因为是新手，还得多练，最近跑了六七百公里，如果当初买油车，可能都不敢怎么练车，肉疼\n\n总的来说，至境L7是越来越喜欢，高速底盘稳得一批，跑120一点感觉都没有，太舒服啦，不过车机系统确实得该升级一下，有时候不太聪明的样子，不过我相信后续车机升级就会有更好的表现～”"
+    },
+    {
+      "content_id": "7573648017400549400",
+      "success": true,
+      "channel": "dongchedi",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "外饰配色金沙米 内饰橙色，巨温柔，我觉得很适合女生，还耐脏，强烈推荐金沙米。没有选择艾维亚版本，因为艾维亚不能选橙色内饰，如果喜欢白紫色内饰的话艾维亚版性价比很高。\n后排空间和后备箱也是很足的，三个人后排不会拥挤。\n智能泊车是我的最爱，真的可以偷懒了，找到车位一键泊车。\nLCC下班高峰实测，全程外环47km，耗电19%，功能良好，看到大车会采取避让和拉大车距，就是容易被插队，可以人工加油门干预，也不会退出LCC。\n总体感受，“谨小慎微”，有着新手驾驶习惯和心理，安全第一。但真的非常智能，驾驶感也非常强，真的是解放懒人，唯一比较累的是半悬空刹车上的右脚。咱自己的命还是要自己把握住，以防万一总没错。\n缺点也是有的，续航来说纯电模式下通勤对于我这种上班距离很远的2天就需要充一次点了，相比于纯电的车容量还是差了不少，唯一的优势在于电量不足的时候可以用油。另外辅助驾驶，车道居中开启的时候，我需要变道时总是会跟我抢方向盘，这点不知道是否可以改进。",
+          "start_index": 0,
+          "end_index": 423,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 1,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "外饰配色金沙米 内饰橙色，巨温柔，我觉得很适合女生，还耐脏，强烈推荐金沙米。没有选择艾维亚版本，因为艾维亚不能选橙色内饰，如果喜欢白紫色内饰的话艾维亚版性价比很高。\n后排空间和后备箱也是很足的，三个人后排不会拥挤。\n智能泊车是我的最爱，真的可以偷懒了，找到车位一键泊车。\nLCC下班高峰实测，全程外环47km，耗电19%，功能良好，看到大车会采取避让和拉大车距，就是容易被插队，可以人工加油门干预，也不会退出LCC。\n总体感受，“谨小慎微”，有着新手驾驶习惯和心理，安全第一。但真的非常智能，驾驶感也非常强，真的是解放懒人，唯一比较累的是半悬空刹车上的右脚。咱自己的命还是要自己把握住，以防万一总没错。\n缺点也是有的，续航来说纯电模式下通勤对于我这种上班距离很远的2天就需要充一次点了，相比于纯电的车容量还是差了不少，唯一的优势在于电量不足的时候可以用油。另外辅助驾驶，车道居中开启的时候，我需要变道时总是会跟我抢方向盘，这点不知道是否可以改进。"
+    },
+    {
+      "content_id": "9180243325111424",
+      "success": true,
+      "channel": "yiche",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "至境L7用车一周体验，好车！！！ 喜提人生第一辆新车！！！\n【第一印象】\n至境L7没有让我失望！！！之前没有见到过灰色实车，去提车路上说实话还是有点忐忑，担心没有滤镜加持下实车没有网上那么好看，好在一切担心都是多余了，看到我的L7的第一眼就挪眼睛哈哈哈！字 帅！遛背，框，整又又长，观年轻运，坐进去又务舒。",
+          "start_index": 0,
+          "end_index": 168,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "车子一些节置的到位，比如关杯架、扶时阻尼，非常有质。",
+          "start_index": 168,
+          "end_index": 204,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【车程】\n4S店工作人员服务态度，来之提帮我把充，耐心致讲解车辆功。",
+          "start_index": 205,
+          "end_index": 252,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "提还赠送遮阳帘、三只氛棒、68gU（插上即可录行频）。",
+          "start_index": 252,
+          "end_index": 285,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【购车花】买奢享，总共花费19.11（裸价18.29，险0.61，上牌0.04，利息0.17）。",
+          "start_index": 286,
+          "end_index": 343,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "其实挺想上艾维亚，但就不想要智驾，如家出个带智驾艾维亚就……\n【驾感】\n4s店到回家有100公里程，这100公里路上开上头，控，加，静音效又佳，而且椅很服很软，半车上不留就踩到100，哈哈哈得一批点觉都没有，进去就觉厚重实，系用料的和系天地别，以后车只会考虑美，希望别来。",
+          "start_index": 343,
+          "end_index": 528,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 6,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "至境L7用车一周体验，好车！！！ 喜提人生第一辆新车！！！\n【第一印象】\n至境L7没有让我失望！！！之前没有见到过灰色实车，去提车路上说实话还是有点忐忑，担心没有滤镜加持下实车没有网上那么好看，好在一切担心都是多余了，看到我的L7的第一眼就挪眼睛哈哈哈！字 帅！遛背，框，整又又长，观年轻运，坐进去又务舒。车子一些节置的到位，比如关杯架、扶时阻尼，非常有质。\n【车程】\n4S店工作人员服务态度，来之提帮我把充，耐心致讲解车辆功。提还赠送遮阳帘、三只氛棒、68gU（插上即可录行频）。\n【购车花】买奢享，总共花费19.11（裸价18.29，险0.61，上牌0.04，利息0.17）。其实挺想上艾维亚，但就不想要智驾，如家出个带智驾艾维亚就……\n【驾感】\n4s店到回家有100公里程，这100公里路上开上头，控，加，静音效又佳，而且椅很服很软，半车上不留就踩到100，哈哈哈得一批点觉都没有，进去就觉厚重实，系用料的和系天地别，以后车只会考虑美，希望别来。"
+    },
+    {
+      "content_id": "9180604330003584",
+      "success": true,
+      "channel": "yiche",
+      "user_type": "owner",
+      "segments": [
+        {
+          "text": "至境L7提车体验：动力隔音俱佳 【购车经历】原来开的是丰田的双擎车型，虽然皮实耐用且省油，但是最大问题是高速动力储备不足和隔音实在不行。",
+          "start_index": 0,
+          "end_index": 68,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "因此换车考虑的就是动力和隔音水平，这正好也是美系车的长处，对比了蒙迪欧燃油版高配和君越艾维亚，考虑到置丰度、驾和格，赶在年对源征收购置税之定至境L7，正赶上上优，裸21.59W，保险7000，终落地22W出。",
+          "start_index": 68,
+          "end_index": 188,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "10月25下，11月9车，掐点11月13交置换申请，非常极限作。",
+          "start_index": 188,
+          "end_index": 229,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【】眼看上去就知道是国产新的型，比较欢前侧点计和腰。",
+          "start_index": 230,
+          "end_index": 272,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "不得说灰确正确择，浅脏和深色沉中作很平。",
+          "start_index": 272,
+          "end_index": 305,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【空间】作为5米长、3米轴距的，空方面只说中矩，前适驾驶姿态，后只说够。",
+          "start_index": 306,
+          "end_index": 356,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "而且因为造型，后部空有些局促，还好后基坐人。",
+          "start_index": 356,
+          "end_index": 386,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【置】继承国产能特配置给的比系足，从底的机素，到驾舱的性置，其标配置已经完全够，我艾维亚版，就冲着rtd可变悬和副驾零重力。",
+          "start_index": 387,
+          "end_index": 473,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【控】机直解决之别克型低挫问题，而且机爆力更，提常。",
+          "start_index": 474,
+          "end_index": 515,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "底实，加上艾维亚可变挂，常城开模就够，等有机会试试更加运悬架式。",
+          "start_index": 515,
+          "end_index": 562,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【驾】对比丰L2级，momenta确实完全不属同时技术。",
+          "start_index": 563,
+          "end_index": 599,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "在京晚峰这种况上尝试，加速更积极，减速比较稳妥，且按照转向灯示变道，基本上在效和乘适取得平。",
+          "start_index": 599,
+          "end_index": 662,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "整体意，有机会试试更长距、更复杂路况智驾。",
+          "start_index": 662,
+          "end_index": 686,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "【足】个顶部全天幕，在了的下确有些晒了，后期会考虑把赠送遮阳帘上，建议后出升级自动遮阳帘项，或者后续提可变璃的置。",
+          "start_index": 687,
+          "end_index": 765,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        },
+        {
+          "text": "另个机，有些逻辑还太应，比如说上会自播放上一音源音乐，论carplay还自带qq音乐，上次去验的时候我旁边站，里就响我歌里音乐，常之尴尬，可以下切换音源至牙或u来解决，但更希望出一自播放功能可选择。",
+          "start_index": 765,
+          "end_index": 899,
+          "keywords": [],
+          "extraction_success": false,
+          "extraction_error": "API调用失败: Error code: 401, with error text {\"error\":{\"code\":\"1000\",\"message\":\"身份验证失败。\"}}"
+        }
+      ],
+      "total_segments": 15,
+      "extraction_success": 0,
+      "total_keywords": 0,
+      "original_content": "至境L7提车体验：动力隔音俱佳 【购车经历】原来开的是丰田的双擎车型，虽然皮实耐用且省油，但是最大问题是高速动力储备不足和隔音实在不行。因此换车考虑的就是动力和隔音水平，这正好也是美系车的长处，对比了蒙迪欧燃油版高配和君越艾维亚，考虑到置丰度、驾和格，赶在年对源征收购置税之定至境L7，正赶上上优，裸21.59W，保险7000，终落地22W出。10月25下，11月9车，掐点11月13交置换申请，非常极限作。\n【】眼看上去就知道是国产新的型，比较欢前侧点计和腰。不得说灰确正确择，浅脏和深色沉中作很平。\n【空间】作为5米长、3米轴距的，空方面只说中矩，前适驾驶姿态，后只说够。而且因为造型，后部空有些局促，还好后基坐人。\n【置】继承国产能特配置给的比系足，从底的机素，到驾舱的性置，其标配置已经完全够，我艾维亚版，就冲着rtd可变悬和副驾零重力。\n【控】机直解决之别克型低挫问题，而且机爆力更，提常。底实，加上艾维亚可变挂，常城开模就够，等有机会试试更加运悬架式。\n【驾】对比丰L2级，momenta确实完全不属同时技术。在京晚峰这种况上尝试，加速更积极，减速比较稳妥，且按照转向灯示变道，基本上在效和乘适取得平。整体意，有机会试试更长距、更复杂路况智驾。\n【足】个顶部全天幕，在了的下确有些晒了，后期会考虑把赠送遮阳帘上，建议后出升级自动遮阳帘项，或者后续提可变璃的置。另个机，有些逻辑还太应，比如说上会自播放上一音源音乐，论carplay还自带qq音乐，上次去验的时候我旁边站，里就响我歌里音乐，常之尴尬，可以下切换音源至牙或u来解决，但更希望出一自播放功能可选择。"
+    }
+  ]
+}

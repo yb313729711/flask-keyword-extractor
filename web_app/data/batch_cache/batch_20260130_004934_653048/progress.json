@@ -1,0 +1,25 @@
+{
+  "batch_id": "batch_20260130_004934_653048",
+  "total_count": 6,
+  "processed_count": 6,
+  "success_count": 5,
+  "failed_count": 1,
+  "start_time": "2026-01-30T00:49:34.655307",
+  "last_update_time": "2026-01-30T00:50:05.363356",
+  "status": "completed",
+  "batches": [
+    {
+      "batch_num": 1,
+      "file": "batch_1_1-6.json",
+      "start_index": 0,
+      "end_index": 6,
+      "count": 6
+    }
+  ],
+  "failed_items": [
+    "test_005"
+  ],
+  "end_time": "2026-01-30T00:50:05.348082",
+  "export_file": "关键词提取结果_batch_20260130_004934_653048_20260130_005005.xlsx",
+  "export_path": "D:\\YB 2026\\Claude Code\\小型SUV销量数据分析_单一车型分析\\V3\\03-提取关键词\\web_app\\exports\\关键词提取结果_batch_20260130_004934_653048_20260130_005005.xlsx"
+}
